@@ -1,7 +1,7 @@
 Welcome to my Master's Thesis wiki!
 
 # Pipeline
-This files create a GUI which run a tRNA alignment pipeline made by Marina Murillo.
+This files create a GUI which run a tRNA alignment pipeline made by Marina Murillo. The GUI and other functions are made by me, Cristina Tuñí.
 
 # Running it in Unix based systems
 ## Requierements
